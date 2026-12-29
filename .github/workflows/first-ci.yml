@@ -1,0 +1,8 @@
+name: First CI
+on: push
+jobs:
+demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print a message
+        run: echo "MotorWatch CI is running"
