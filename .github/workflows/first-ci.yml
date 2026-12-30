@@ -1,7 +1,8 @@
 name: First CI
 on: push
+
 jobs:
-demo:
+  demo:
     runs-on: ubuntu-latest
     steps:
       - name: Print a message
